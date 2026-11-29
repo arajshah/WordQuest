@@ -1,3 +1,5 @@
+// VoiceInput captures spoken words through the browser speech recognition API.
+// It passes the recognized result back to the game.
 import React, { useState, useRef, useEffect } from 'react';
 
 function VoiceInput({ onResult }) {
