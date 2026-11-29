@@ -1,4 +1,5 @@
 // client/src/pages/CustomBoards.js
+// Lets players build, manage, and play custom boards with typed or spoken word input.
 import React, { useEffect, useState } from 'react';
 import styled from 'styled-components';
 import Board from '../Board';
