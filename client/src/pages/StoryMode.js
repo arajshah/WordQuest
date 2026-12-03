@@ -1,3 +1,4 @@
+// Story Mode page: plays board levels, checks words, and offers voice input and hints.
 import React, { useEffect, useState } from 'react';
 import styled from 'styled-components';
 import Board from '../Board';
