@@ -1,3 +1,4 @@
+// Store page: lists reward items and lets logged-in users buy them with coins.
 import React, { useEffect, useState } from 'react';
 import styled from 'styled-components';
 import BackButton from '../components/BackButton';
