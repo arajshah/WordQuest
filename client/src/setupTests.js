@@ -1,3 +1,4 @@
+// Test setup: loads jest-dom matchers for the client test suite.
 // jest-dom adds custom jest matchers for asserting on DOM nodes.
 // allows you to do things like:
 // expect(element).toHaveTextContent(/react/i)
