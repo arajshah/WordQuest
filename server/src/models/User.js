@@ -1,3 +1,4 @@
+// A player account: Google id, profile, coins, and achievements.
 // server/src/models/User.js
 const mongoose = require('mongoose');
 
