@@ -1,3 +1,4 @@
+// A user-created board: name, letter grid, creator, and creation time.
 const mongoose = require('mongoose');
 
 const boardSchema = new mongoose.Schema({
