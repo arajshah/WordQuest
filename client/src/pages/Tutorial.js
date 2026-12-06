@@ -1,3 +1,4 @@
+// Tutorial page: explains the game to new players.
 import React, { useEffect, useState } from 'react';
 import styled from 'styled-components';
 import BackButton from '../components/BackButton';
