@@ -1,3 +1,4 @@
+// Connects to MongoDB using the MONGODB_URI environment variable.
 const mongoose = require('mongoose');
 
 async function connectDB() {
