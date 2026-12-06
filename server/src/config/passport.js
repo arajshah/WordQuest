@@ -1,3 +1,4 @@
+// Google OAuth login: serializes the user id into the session.
 const passport = require('passport');
 const GoogleStrategy = require('passport-google-oauth20').Strategy;
 const User = require('../models/User');
