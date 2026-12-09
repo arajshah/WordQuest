@@ -1,4 +1,5 @@
 // src/models/Level.js
+// Level model: one document per game level, with its board grid, hints, and rewards.
 
 const mongoose = require('mongoose');
 
