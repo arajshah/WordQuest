@@ -1,4 +1,5 @@
 // client/src/components/Navbar.js
+// Top navigation bar: app title plus login, logout, and page links.
 import React, { useEffect, useState } from 'react';
 import { AppBar, Toolbar, Typography, Button } from '@mui/material';
 
