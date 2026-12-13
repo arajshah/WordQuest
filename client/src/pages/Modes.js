@@ -1,4 +1,5 @@
 // Game mode selection page.
+// Routes players to Classic, Story, or Custom mode.
 
 import React from 'react';
 import styled from 'styled-components';
