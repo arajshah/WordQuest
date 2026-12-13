@@ -1,4 +1,5 @@
 // Client helpers for the WordQuest API.
+// Parses JSON responses from the local API server on port 4000.
 // Fetch the classic and story boards and check a guessed word
 // against the server.
 
