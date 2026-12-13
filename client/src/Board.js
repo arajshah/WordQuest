@@ -1,4 +1,5 @@
 // Letter grid for a WordQuest board.
+// Uses the board length to set the number of grid columns.
 // Renders each letter in a fixed-size cell, one row per board row.
 
 import React from 'react';
