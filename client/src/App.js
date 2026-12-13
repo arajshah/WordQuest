@@ -1,4 +1,5 @@
 // WordQuest root component.
+// Keeps the navigation bar visible across all routes.
 // Defines the client-side routes for the game modes, custom boards,
 // profile, store, and tutorial pages.
 
