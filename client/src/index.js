@@ -1,4 +1,5 @@
 // client/src/index.js
+// Enables React StrictMode for the client application.
 // React entry point: mounts the App under the MUI theme provider.
 import React from 'react';
 import ReactDOM from 'react-dom/client';
