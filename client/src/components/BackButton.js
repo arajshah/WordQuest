@@ -1,4 +1,5 @@
 // client/src/components/BackButton.js
+// Uses React Router navigation instead of a browser history step.
 // Button that navigates back to the home page.
 import React from 'react';
 import { useNavigate } from 'react-router-dom';
