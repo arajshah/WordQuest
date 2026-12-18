@@ -1,5 +1,6 @@
 // client/src/components/Navbar.js
 // Top navigation bar: app title plus login, logout, and page links.
+// Auth state controls whether login or logout is shown.
 import React, { useEffect, useState } from 'react';
 import { AppBar, Toolbar, Typography, Button } from '@mui/material';
 
