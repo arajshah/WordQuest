@@ -1,5 +1,6 @@
 // The Profile page shows the player profile and progress.
 // It displays the player information and game progress.
+// The page links back through the back button.
 import React, { useEffect, useState } from 'react';
 import styled from 'styled-components';
 import BackButton from '../components/BackButton';
