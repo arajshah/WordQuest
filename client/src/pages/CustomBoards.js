@@ -1,6 +1,7 @@
 // client/src/pages/CustomBoards.js
 // Converts space-separated letters and newline-separated rows into a board grid.
 // Lets players build, manage, and play custom boards with typed or spoken word input.
+// Saved boards can be replayed from this page.
 import React, { useEffect, useState } from 'react';
 import styled from 'styled-components';
 import Board from '../Board';
