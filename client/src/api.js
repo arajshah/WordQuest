@@ -2,6 +2,7 @@
 // Parses JSON responses from the local API server on port 4000.
 // Fetch the classic and story boards and check a guessed word
 // against the server.
+// Word checks are sent as JSON in a POST request.
 
 export const fetchBoard = async () => {
   const response = await fetch('http://localhost:4000/api/boards');
