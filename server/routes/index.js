@@ -1,3 +1,4 @@
+// Top-level route registration for the API.
 // Index router: mounts every route module and serves the board preview
 // and word-check endpoints.
 
