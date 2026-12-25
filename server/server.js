@@ -1,3 +1,4 @@
+// Express server entry point and route wiring.
 // WordQuest server entry point.
 // Loads environment variables, connects to the database, wires up
 // logging, CORS, JSON parsing, sessions, and auth, mounts the
