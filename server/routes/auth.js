@@ -1,3 +1,4 @@
+// Authentication routes for player accounts.
 // Auth routes: Google OAuth login and callback, logout, and auth status
 // check for the current session.
 
