@@ -1,3 +1,4 @@
+// Hint routes for in-progress games.
 // Hint route: returns a random letter from the board, or a clue pointing
 // at words starting with a given letter.
 
