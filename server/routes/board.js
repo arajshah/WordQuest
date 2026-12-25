@@ -1,3 +1,4 @@
+// Board generation and word validation routes.
 // Board routes: create, list, retrieve, and delete custom boards for the
 // authenticated user.
 
