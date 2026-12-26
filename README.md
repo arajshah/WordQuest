@@ -2,6 +2,8 @@
 
 WordQuest is an engaging and interactive word puzzle game that challenges players to find words on a Boggle-style board. The game features multiple modes, including Classic Mode and Story Mode, each offering unique gameplay experiences. Players can also create custom boards, use voice input to submit words, and receive hints to help them progress. The game is built with React for the frontend and Node.js for the backend, ensuring a seamless and responsive user experience.
 
+Hints and custom boards let players adjust the difficulty of a round.
+
 ## Features
 
 - **Classic Mode:** Find as many words as possible on a randomly generated board.
