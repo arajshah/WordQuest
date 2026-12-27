@@ -1,6 +1,7 @@
 // Board generation and word validation routes.
 // Board routes: create, list, retrieve, and delete custom boards for the
 // authenticated user.
+// Custom boards belong to the authenticated user.
 
 const express = require('express');
 const router = express.Router();
