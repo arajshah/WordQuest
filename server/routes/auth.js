@@ -1,6 +1,7 @@
 // Authentication routes for player accounts.
 // Auth routes: Google OAuth login and callback, logout, and auth status
 // check for the current session.
+// Login requests profile and email scopes from Google.
 
 const express = require('express');
 const router = express.Router();
