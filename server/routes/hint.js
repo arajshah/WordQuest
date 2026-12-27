@@ -1,6 +1,7 @@
 // Hint routes for in-progress games.
 // Hint route: returns a random letter from the board, or a clue pointing
 // at words starting with a given letter.
+// Hints are generated from the current board state.
 
 const express = require('express');
 const router = express.Router();
