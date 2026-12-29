@@ -1,5 +1,6 @@
 // Story routes: list all story mode levels, or fetch a single level by
 // its level number.
+// Levels are returned in ascending level-number order.
 
 const express = require('express');
 const router = express.Router();
