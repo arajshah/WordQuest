@@ -1,5 +1,6 @@
 // Rewards routes: mock store items, awarding coins to a user, and buying
 // an item from the store.
+// The store list is a fixed in-memory set of two items.
 
 // server/src/routes/rewards.js
 const express = require('express');
