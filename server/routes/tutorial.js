@@ -1,4 +1,5 @@
 // Tutorial route: serves the static tutorial content for new players.
+// The four steps are returned as JSON from the root route.
 
 const express = require('express');
 const router = express.Router();
