@@ -2,6 +2,7 @@
 // Board routes: create, list, retrieve, and delete custom boards for the
 // authenticated user.
 // Custom boards belong to the authenticated user.
+// Creating a board requires a name and a grid.
 
 const express = require('express');
 const router = express.Router();
