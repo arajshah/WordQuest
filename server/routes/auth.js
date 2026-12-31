@@ -2,6 +2,7 @@
 // Auth routes: Google OAuth login and callback, logout, and auth status
 // check for the current session.
 // Login requests profile and email scopes from Google.
+// Failed Google logins redirect back to the home page.
 
 const express = require('express');
 const router = express.Router();
