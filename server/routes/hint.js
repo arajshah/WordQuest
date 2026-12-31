@@ -2,6 +2,7 @@
 // Hint route: returns a random letter from the board, or a clue pointing
 // at words starting with a given letter.
 // Hints are generated from the current board state.
+// Hints require the hint achievement to be unlocked.
 
 const express = require('express');
 const router = express.Router();
